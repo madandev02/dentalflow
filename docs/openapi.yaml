@@ -1,0 +1,58 @@
+openapi: 3.0.3
+info:
+  title: DentalFlow API
+  version: 1.0.0
+  description: REST API for clinic operations, authentication, patients, dentists, appointments, treatments, medical records, and reports.
+servers:
+  - url: http://localhost:8000/api
+paths:
+  /auth/login:
+    post:
+      summary: Login and receive a Sanctum token
+      requestBody:
+        required: true
+      responses:
+        '200':
+          description: Authenticated
+  /auth/register:
+    post:
+      summary: Register a new user
+      responses:
+        '201':
+          description: Created
+  /dashboard:
+    get:
+      summary: Dashboard statistics
+      responses:
+        '200':
+          description: OK
+  /patients:
+    get:
+      summary: List patients
+      responses:
+        '200':
+          description: OK
+  /appointments:
+    get:
+      summary: List appointments
+      responses:
+        '200':
+          description: OK
+  /treatments:
+    get:
+      summary: List treatments
+      responses:
+        '200':
+          description: OK
+  /medical-records:
+    get:
+      summary: List medical records
+      responses:
+        '200':
+          description: OK
+  /reports/overview:
+    get:
+      summary: Reports overview
+      responses:
+        '200':
+          description: OK
