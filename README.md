@@ -65,9 +65,3 @@ Recommended production adjustments:
 - `frontend/` React app
 - `docs/` ERD, API spec, and media placeholders
 - `docker-compose.yml` local orchestration
-
-## Notes
-
-- All visible text is in English.
-- Dashboard values come from the database; no fake metrics are hardcoded.
-- The current seed data is intentionally realistic so recruiters can evaluate the app immediately after startup.
